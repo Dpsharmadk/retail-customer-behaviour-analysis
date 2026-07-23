@@ -16,17 +16,29 @@ An end-to-end data analytics project analyzing 3,900 customer purchases to uncov
 ## Project Workflow
 
 Raw Dataset
+
 ↓
+
 Data Cleaning with Python
+
 ↓
+
 Feature Engineering
+
 ↓
+
 PostgreSQL Database Integration
+
 ↓
+
 SQL Business Analysis
+
 ↓
+
 Power BI Dashboard
+
 ↓
+
 Business Recommendations
 
 ## Key Business Questions
