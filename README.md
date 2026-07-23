@@ -58,6 +58,10 @@ Business Recommendations
 - Subscribers showed stronger spending and loyalty behavior.
 - Customer segmentation revealed opportunities to convert new customers into returning and loyal customers.
 
+## Dashboard 
+<img width="1280" height="720" alt="Dashboard" src="https://github.com/user-attachments/assets/3893cb12-7eb1-4dc2-a3ff-01d94d16d0ec" />
+
+
 ## Business Recommendations
 
 - Promote subscription benefits.
